@@ -1,0 +1,2 @@
+# Fast-Site
+Site-statique
