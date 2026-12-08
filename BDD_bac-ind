@@ -1,6 +1,0 @@
-const formations = [
-  { titre: "Parler en public", note: 4 },
-  { titre: "Gérer le stress", note: 5 },
-  { titre: "Travailler en équipe", note: 3 },
-  { titre: "Gérer son temps", note: 4 }
-];
