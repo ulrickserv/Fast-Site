@@ -1,12 +1,13 @@
-const formations = [
-  { titre: "Parler en public", note: 4 },
-  { titre: "Gérer le stress", note: 5 },
-  { titre: "Travailler en équipe", note: 3 },
-  { titre: "Gérer son temps", note: 4 }
-];
+const etoile1 = document.querySelectorAll(".etoiles")[0];
+const etoile2 = document.querySelectorAll(".etoiles")[1];
+const etoile3 = document.querySelectorAll(".etoiles")[2];
+const etoile4 = document.querySelectorAll(".etoiles")[3];
 
-document.querySelectorAll(".etoiles").forEach((bloc, index) => {
-  const note = formations[index].note;
-  bloc.textContent = "★".repeat(note) + "☆".repeat(5 - note);
-  bloc.setAttribute("aria-label", `${note} étoiles sur 5`);
-});
+etoile1.textContent = "★★★★☆";
+etoile2.textContent = "★★★★★";
+
+// J'affiche 3 étoiles sur 5 pour la troisième formation
+etoile3.textContent = "★★★☆☆";
+
+// J'affiche 4 étoiles sur 5 pour la quatrième formation
+etoile4.textContent = "★★★★☆";
