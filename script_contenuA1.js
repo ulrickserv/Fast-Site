@@ -1,6 +1,6 @@
-const etoiles = document.querySelectorAll(".contenuA1 .etoiles");
+const etoilesA1 = document.querySelectorAll(".contenuA1 .etoiles");
 
-etoiles[0].textContent = "★★★★★";
-etoiles[1].textContent = "★★★★★";
-etoiles[2].textContent = "★★★★☆";
-etoiles[3].textContent = "★★★★☆";
+etoilesA1[0].textContent = "★★★★★";
+etoilesA1[1].textContent = "★★★★★";
+etoilesA1[2].textContent = "★★★★☆";
+etoilesA1[3].textContent = "★★★★☆";
