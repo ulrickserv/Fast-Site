@@ -5,9 +5,5 @@ const etoile4 = document.querySelectorAll(".etoiles")[3];
 
 etoile1.textContent = "★★★★☆";
 etoile2.textContent = "★★★★★";
-
-// J'affiche 3 étoiles sur 5 pour la troisième formation
 etoile3.textContent = "★★★☆☆";
-
-// J'affiche 4 étoiles sur 5 pour la quatrième formation
 etoile4.textContent = "★★★★☆";
