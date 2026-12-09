@@ -31,14 +31,15 @@
   }
   
   nav img {
-    width: 90px;
+    width: 84px;
   }
   
   nav p {
-    margin-right: 10px;
+    margin-right: auto;
   }
   
   nav input {
+    width: 477px;
     padding: 8px;
     color: white;
     background: transparent;
