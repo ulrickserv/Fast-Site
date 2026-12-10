@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    /* largeur, police et couleur générale */
+  }
+  
+  img {
+    /* comportement général des images */
+  }
+  
+  /* Navigation */
+  header {
+  }
+  
+  nav {
+  }
+  
+  nav img {
+  }
+  
+  nav p {
+  }
+  
+  #recherche {
+  }
+  
+  .Inscription {
+  }
+  
+  .Inscription button {
+  }
+  
+  /* Bannière d'accueil */
+  .hero {
+  }
+  
+  .hero h1 {
+  }
+  
+  .hero p {
+  }
+  
+  .hero img {
+  }
+  
+  .hero button {
+  }
+  
+  /* Formations */
+  .contenuA1 {
+  }
+  
+  .contenuA1 article {
+  }
+  
+  .contenuA1 article img {
+  }
+  
+  .contenuA1 h3 {
+  }
+  
+  .contenuA1 .etoiles {
+  }
+  
+  .contenuA2 {
+  }
+  
+  .contenuA2 article {
+  }
+  
+  .contenuA2 article img {
+  }
+  
+  .contenuA2 h3 {
+  }
+  
+  .contenuA2 .etoiles {
+  }
+  
+  /* Avis clients */
+  .mid-page {
+  }
+  
+  .avis_container {
+  }
+  
+  .avie {
+  }
+  
+  .avie img {
+  }
+  
+  .avie .etoiles {
+  }
+  
+  /* Autres sections */
+  .Les_aventages_Klivio {
+  }
+  
+  .Creée_vos_formations_avec_Klivio {
+  }
+  
+  .A_propos_de_Klivio {
+  }
+  
+  .Nous_contacte {
+  }
+  
+  footer {
+  }
+  
+  .Mentions_légales {
+  }
+  
+  .Coordonnées {
+  }
