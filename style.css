@@ -43,8 +43,10 @@
   }
   
   .recherche {
-    margin-right: auto;
-    }
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
   
   nav img {
     width: 84px;
@@ -52,8 +54,7 @@
   }
   
   nav p {
-    margin-right: auto;
-    font-size: 15px;
+    margin-right: 0;
   }
   
   #recherche {
