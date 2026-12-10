@@ -36,6 +36,15 @@
     justify-content: space-between;
     gap: 24px;
   }
+
+  nav {
+    display: flex;
+    align-items: center;
+  }
+  
+  .recherche {
+    margin-right: auto;
+    }
   
   nav img {
     width: 84px;
