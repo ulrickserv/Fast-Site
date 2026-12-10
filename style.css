@@ -31,7 +31,10 @@
   }
   
   nav img {
-    width: 90px;
+    width: 84px;
+    height: 31px;
+    object-fit: contain;
+    opacity: 1;
   }
   
   nav p {
