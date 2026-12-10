@@ -1,10 +1,15 @@
 /* Règles générales */
 * {
-    box-sizing: border-box;
+    width: 110;
+    height: 18;
+    top: 31px;
+    left: 350px;
+    opacity: 1;
   }
   
   body {
     margin: 0;
+    font-family: Montserrat;
     font-family: Arial, sans-serif;
     color: #17243b;
   }
@@ -38,8 +43,14 @@
   }
   
   nav p {
-    margin-right: auto;
-  }
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+    }
   
   nav input {
     padding: 8px;
