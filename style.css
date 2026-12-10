@@ -233,3 +233,818 @@
       grid-template-columns: 1fr;
     }
   }
+
+/* ==================================================
+   Palette et réglages communs pour la maquette Klivio
+   ================================================== */
+:root {
+  --bleu-nuit: #16243b;
+  --vert-klivio: #3ed88e;
+  --turquoise-klivio: #1bbbd2;
+  --texte-klivio: #17243b;
+  --fond-clair: #f4f4f4;
+  --jaune-etoile: #ffb900;
+}
+
+body {
+  color: var(--texte-klivio);
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ==================================================
+   Navigation : logo, lien, recherche et boutons
+   ================================================== */
+header {
+  color: #ffffff;
+  background: var(--bleu-nuit);
+}
+
+nav.navigation-principale {
+  width: min(90%, 1510px);
+  min-height: 80px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto auto minmax(280px, 1fr) auto;
+  align-items: center;
+  column-gap: clamp(24px, 4vw, 72px);
+}
+
+.navigation-principale > img {
+  width: 84px;
+  height: auto;
+}
+
+.nav-link {
+  color: #ffffff;
+  font-size: 15px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.search-box {
+  width: min(100%, 470px);
+  height: 40px;
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+}
+
+.search-box input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0 12px;
+  color: #ffffff;
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.search-box input::placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+.search-box button {
+  width: 42px;
+  height: 100%;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.search-box button img {
+  width: 20px;
+  height: 20px;
+}
+
+.account-actions,
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.account-actions button,
+.footer-actions button {
+  min-width: 100px;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.btn-login {
+  color: var(--bleu-nuit);
+  background: #ffffff;
+}
+
+.btn-signup {
+  color: var(--bleu-nuit);
+  background: linear-gradient(100deg, var(--vert-klivio), var(--turquoise-klivio));
+}
+
+/* ==================================================
+   Bannière : photo de fond, dégradé et texte centré
+   ================================================== */
+.hero {
+  min-height: clamp(320px, 26.8vw, 450px);
+  padding: 48px 24px;
+  isolation: isolate;
+}
+
+.hero::before {
+  background: linear-gradient(105deg, rgb(55 213 143 / 82%), rgb(21 177 207 / 82%));
+}
+
+.hero img {
+  object-position: center;
+}
+
+.hero h1 {
+  max-width: 1100px;
+  margin: 0 0 12px;
+  font-size: clamp(28px, 3.2vw, 48px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.hero p {
+  width: auto;
+  height: auto;
+  position: static;
+  margin: 0 0 22px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: clamp(14px, 1.25vw, 20px);
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: uppercase;
+}
+
+.hero button {
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* ==================================================
+   Cartes de formations : populaires et récentes
+   ================================================== */
+.contenuA1,
+.contenuA2 {
+  padding: 46px max(6.5%, calc((100% - 1510px) / 2)) 50px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: clamp(24px, 5.3vw, 90px);
+  row-gap: 22px;
+}
+
+.contenuA1 {
+  color: var(--texte-klivio);
+  background: #ffffff;
+}
+
+.contenuA2 {
+  color: #ffffff;
+  background: var(--bleu-nuit);
+}
+
+.contenuA1 h2,
+.contenuA2 h2,
+.contenuA1 > button,
+.contenuA2 > button {
+  grid-column: 1 / -1;
+}
+
+.contenuA1 h2,
+.contenuA2 h2 {
+  margin: 0 0 16px;
+  font-size: clamp(26px, 2.2vw, 36px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.contenuA1 article,
+.contenuA2 article {
+  min-width: 0;
+}
+
+.contenuA1 article > img,
+.contenuA2 article > img {
+  width: 100%;
+  aspect-ratio: 1.48;
+  object-fit: cover;
+  background: var(--vert-klivio);
+}
+
+.contenuA1 article > p:first-of-type,
+.contenuA2 article > p:first-of-type {
+  width: max-content;
+  max-width: 100%;
+  min-height: 30px;
+  margin: -16px 8px 8px auto;
+  padding: 4px 11px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #ffffff;
+  background: var(--bleu-nuit);
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgb(0 0 0 / 20%);
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.contenuA2 article > p:first-of-type {
+  color: var(--bleu-nuit);
+  background: #ffffff;
+}
+
+.contenuA1 article > p:first-of-type del,
+.contenuA2 article > p:first-of-type del {
+  margin-left: 4px;
+  color: #aeb6c3;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.contenuA1 article h3,
+.contenuA2 article h3 {
+  margin: 8px 0 5px;
+  font-size: clamp(16px, 1.25vw, 20px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.contenuA1 article > p:not(:first-of-type),
+.contenuA2 article > p:not(:first-of-type) {
+  margin: 5px 0;
+  font-size: clamp(12px, 0.9vw, 15px);
+  line-height: 1.35;
+}
+
+.contenuA1 .etoiles,
+.contenuA2 .etoiles {
+  display: block;
+  margin: 4px 0;
+  color: var(--jaune-etoile);
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: 0.03em;
+}
+
+.contenuA1 > button,
+.contenuA2 > button {
+  justify-self: center;
+  min-height: 40px;
+  margin-top: 16px;
+  padding: 0 24px;
+  color: #ffffff;
+  background: var(--bleu-nuit);
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.contenuA2 > button {
+  color: var(--bleu-nuit);
+  background: #ffffff;
+}
+
+/* ==================================================
+   Avis clients : portraits et témoignages en colonnes
+   ================================================== */
+.mid-page {
+  padding: 54px max(8%, calc((100% - 1420px) / 2)) 86px;
+  background: #ffffff;
+}
+
+.mid-page > h2 {
+  margin: 0 0 52px;
+  color: var(--bleu-nuit);
+  font-size: clamp(28px, 2.5vw, 40px);
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.avis_container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(36px, 6vw, 90px);
+}
+
+.avie img {
+  width: 136px;
+  height: 136px;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avie h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.avie .etoiles {
+  margin-bottom: 10px;
+  color: var(--jaune-etoile);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.avie p {
+  margin: 0;
+  color: #40434a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==================================================
+   Avantages Klivio : liste avec petites icônes et photo
+   ================================================== */
+.Les_aventages_Klivio {
+  padding: 72px max(6.5%, calc((100% - 1510px) / 2));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 70px);
+  background: var(--fond-clair);
+}
+
+.Les_aventages_Klivio > h2,
+.Les_aventages_Klivio > p {
+  grid-column: 1;
+}
+
+.Les_aventages_Klivio > h2 {
+  margin: 0 0 28px;
+  font-size: clamp(28px, 2.5vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.Les_aventages_Klivio > p,
+.Creée_vos_formations_avec_Klivio > p {
+  margin: 12px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  font-size: clamp(15px, 1.2vw, 20px);
+  line-height: 1.35;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  object-fit: contain;
+}
+
+.Les_aventages_Klivio .feature-icon {
+  filter: brightness(0) saturate(100%) invert(67%) sepia(75%) saturate(450%) hue-rotate(98deg) brightness(94%) contrast(90%);
+}
+
+.Les_aventages_Klivio > img {
+  width: 100%;
+  height: 100%;
+  max-height: 470px;
+  grid-column: 2;
+  grid-row: 1 / span 7;
+  object-fit: cover;
+}
+
+/* ==================================================
+   Créez vos formations : photo et icônes blanches
+   ================================================== */
+.Creée_vos_formations_avec_Klivio {
+  padding: 42px max(6.5%, calc((100% - 1510px) / 2));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 5vw, 80px);
+  color: var(--bleu-nuit);
+  background: var(--vert-klivio);
+}
+
+.Creée_vos_formations_avec_Klivio > h2,
+.Creée_vos_formations_avec_Klivio > p {
+  grid-column: 2;
+}
+
+.Creée_vos_formations_avec_Klivio > h2 {
+  margin: 0 0 24px;
+  font-size: clamp(26px, 2.4vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.Creée_vos_formations_avec_Klivio > img {
+  width: 100%;
+  height: 100%;
+  max-height: 500px;
+  grid-column: 1;
+  grid-row: 1 / span 6;
+  object-fit: cover;
+}
+
+.Creée_vos_formations_avec_Klivio .feature-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* ==================================================
+   À propos : texte sur fond clair, logo sur fond bleu
+   ================================================== */
+.A_propos_de_Klivio {
+  min-height: 560px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--fond-clair);
+}
+
+.A_propos_de_Klivio > h2,
+.A_propos_de_Klivio > p {
+  grid-column: 1;
+  margin-right: 9%;
+  margin-left: max(9%, calc((100vw - 1510px) / 2));
+}
+
+.A_propos_de_Klivio > h2 {
+  margin-top: 90px;
+  margin-bottom: 24px;
+  font-size: clamp(28px, 2.5vw, 40px);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.A_propos_de_Klivio > p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.A_propos_de_Klivio > img {
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  padding: 18%;
+  background: var(--bleu-nuit);
+  object-fit: contain;
+}
+
+/* ==================================================
+   Contact : deux petits champs et un grand message
+   ================================================== */
+.Nous_contacte {
+  padding: 56px max(8%, calc((100% - 1400px) / 2)) 72px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px clamp(36px, 8vw, 140px);
+  background: #ffffff;
+}
+
+.Nous_contacte > h3 {
+  width: fit-content;
+  margin: 0 auto 10px;
+  padding-bottom: 20px;
+  position: relative;
+  grid-column: 1 / -1;
+  color: var(--bleu-nuit);
+  font-size: clamp(28px, 2.5vw, 40px);
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.Nous_contacte > h3::after {
+  content: "";
+  height: 1px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--vert-klivio);
+}
+
+.Nous_contacte label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.Nous_contacte input,
+.Nous_contacte textarea {
+  width: 100%;
+  padding: 14px 18px;
+  color: #ffffff;
+  background: var(--bleu-nuit);
+  border: 0;
+  font-size: 14px;
+}
+
+.Nous_contacte input {
+  min-height: 44px;
+}
+
+.Nous_contacte textarea {
+  min-height: 190px;
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+.Nous_contacte input::placeholder,
+.Nous_contacte textarea::placeholder {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.Nous_contacte > button {
+  width: min(265px, 100%);
+  min-height: 44px;
+  grid-column: 1 / -1;
+  justify-self: center;
+  color: var(--bleu-nuit);
+  background: var(--vert-klivio);
+  border: 0;
+  border-radius: 5px;
+}
+
+/* ==================================================
+   Pied de page : logo, coordonnées et réseaux sociaux
+   ================================================== */
+footer {
+  padding: 0 max(6.5%, calc((100% - 1510px) / 2)) 60px;
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr 1.2fr auto;
+  align-items: start;
+  column-gap: 36px;
+  color: #ffffff;
+  background: var(--bleu-nuit);
+}
+
+footer::before {
+  content: "";
+  height: 14px;
+  grid-column: 1 / -1;
+  margin: 0 calc(-1 * max(6.5%, (100% - 1510px) / 2)) 58px;
+  background: linear-gradient(90deg, var(--vert-klivio), var(--turquoise-klivio));
+}
+
+footer > img {
+  width: min(190px, 100%);
+  height: auto;
+}
+
+footer h4 {
+  margin: 8px 0 18px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+footer .Mentions_légales p,
+footer .Coordonnées p {
+  margin: 8px 0;
+  color: #e3e7ed;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+footer .Coordonnées p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+footer .Coordonnées img {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footer-actions {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.footer-actions button {
+  width: 130px;
+}
+
+.footer-bottom {
+  min-height: 72px;
+  margin-top: 28px;
+  padding-top: 22px;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-top: 1px solid var(--vert-klivio);
+}
+
+.footer-bottom > p {
+  margin: 0;
+  color: #e3e7ed;
+  font-size: 13px;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-socials span {
+  margin-right: 4px;
+  color: #e3e7ed;
+  font-size: 14px;
+}
+
+.footer-socials img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* ==================================================
+   Adaptation tablette et téléphone
+   ================================================== */
+@media (max-width: 900px) {
+  nav.navigation-principale {
+    width: 92%;
+    padding: 14px 0;
+    grid-template-columns: auto 1fr auto;
+    gap: 18px;
+  }
+
+  .nav-link {
+    justify-self: center;
+  }
+
+  .search-box {
+    width: 100%;
+    max-width: none;
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .account-actions {
+    justify-self: end;
+    gap: 8px;
+  }
+
+  .contenuA1,
+  .contenuA2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-right: 6%;
+    padding-left: 6%;
+    column-gap: 28px;
+  }
+
+  .avis_container {
+    gap: 36px;
+  }
+
+  footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  nav.navigation-principale {
+    grid-template-columns: auto 1fr;
+  }
+
+  .nav-link {
+    justify-self: end;
+  }
+
+  .account-actions {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  .hero {
+    min-height: 330px;
+  }
+
+  .hero h1 {
+    font-size: clamp(27px, 8vw, 38px);
+  }
+
+  .contenuA1,
+  .contenuA2 {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .avis_container {
+    grid-template-columns: 1fr;
+  }
+
+  .Les_aventages_Klivio,
+  .Creée_vos_formations_avec_Klivio,
+  .A_propos_de_Klivio {
+    grid-template-columns: 1fr;
+    padding: 42px 7%;
+  }
+
+  .Les_aventages_Klivio > img,
+  .Creée_vos_formations_avec_Klivio > img {
+    grid-column: 1;
+    grid-row: auto;
+    max-height: 360px;
+  }
+
+  .Creée_vos_formations_avec_Klivio > h2,
+  .Creée_vos_formations_avec_Klivio > p {
+    grid-column: 1;
+  }
+
+  .A_propos_de_Klivio > h2,
+  .A_propos_de_Klivio > p,
+  .A_propos_de_Klivio > img {
+    grid-column: 1;
+    margin-left: 7%;
+  }
+
+  .A_propos_de_Klivio > h2 {
+    margin-top: 0;
+  }
+
+  .A_propos_de_Klivio > img {
+    min-height: 300px;
+    margin: 20px 0 -42px;
+    padding: 18%;
+  }
+
+  .Nous_contacte {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .Nous_contacte > h3,
+  .Nous_contacte textarea,
+  .Nous_contacte > button {
+    grid-column: 1;
+  }
+
+  footer {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-socials {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
