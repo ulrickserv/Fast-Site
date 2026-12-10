@@ -1,119 +1,200 @@
+/* Base générale */
 * {
     box-sizing: border-box;
   }
   
+  html,
   body {
-    max-width: 1680px;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0;
+  }
+  
+  body {
+    font-family: "Montserrat", Arial, sans-serif;
+    color: #17243b;
   }
   
   img {
-    /* comportement général des images */
+    display: block;
+    max-width: 100%;
   }
   
-  /* Navigation */
+  /* Barre du haut */
   header {
+    width: 100%;
+    color: white;
+    background-color: #17243b;
   }
   
   nav {
+    width: 90%;
+    max-width: 1440px;
+    min-height: 52px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
   }
   
   nav img {
+    width: 84px;
+    height: auto;
   }
   
   nav p {
+    margin-right: auto;
+    font-size: 15px;
   }
   
   #recherche {
+    width: 255px;
+    padding: 8px 10px;
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
   }
   
   .Inscription {
+    display: flex;
+    gap: 10px;
   }
   
-  .Inscription button {
+  button {
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .Inscription button:last-child {
+    color: #17243b;
+    background-color: #20c9b5;
   }
   
   /* Bannière d'accueil */
   .hero {
+    min-height: 240px;
+    padding: 30px 20px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
   }
   
-  .hero h1 {
-  }
-  
-  .hero p {
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, #40d493cc, #20b9d5cc);
   }
   
   .hero img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    object-fit: cover;
+  }
+  
+  .hero h1 {
+    font-size: clamp(22px, 3vw, 34px);
+  }
+  
+  .hero p {
+    font-size: 14px;
   }
   
   .hero button {
+    color: #17243b;
+    background-color: white;
   }
   
-  /* Formations */
+  /* Formations populaires */
   .contenuA1 {
+    width: 100%;
+    padding: 24px 7% 28px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    background-color: white;
+  }
+  
+  .contenuA1 h2,
+  .contenuA1 > button {
+    grid-column: 1 / -1;
   }
   
   .contenuA1 article {
+    min-width: 0;
+    position: relative;
   }
   
   .contenuA1 article img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
   }
   
-  .contenuA1 h3 {
+  .contenuA1 article > p:first-of-type {
+    position: absolute;
+    top: 90px;
+    right: 5px;
+    margin: 0;
+    padding: 4px 8px;
+    color: white;
+    background-color: #17243b;
+    border-radius: 20px;
+    font-size: 12px;
+  }
+  
+  .contenuA1 article h3 {
+    margin-bottom: 5px;
+    font-size: 16px;
+  }
+  
+  .contenuA1 article p {
+    font-size: 12px;
   }
   
   .contenuA1 .etoiles {
+    color: #ffb900;
   }
   
-  .contenuA2 {
+  .contenuA1 > button {
+    justify-self: center;
+    color: white;
+    background-color: #17243b;
   }
   
-  .contenuA2 article {
+  /* Adaptation aux écrans plus petits */
+  @media (max-width: 700px) {
+    nav {
+      width: 94%;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+  
+    #recherche {
+      width: 100%;
+    }
+  
+    .contenuA1 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      padding-right: 5%;
+      padding-left: 5%;
+    }
   }
   
-  .contenuA2 article img {
-  }
-  
-  .contenuA2 h3 {
-  }
-  
-  .contenuA2 .etoiles {
-  }
-  
-  /* Avis clients */
-  .mid-page {
-  }
-  
-  .avis_container {
-  }
-  
-  .avie {
-  }
-  
-  .avie img {
-  }
-  
-  .avie .etoiles {
-  }
-  
-  /* Autres sections */
-  .Les_aventages_Klivio {
-  }
-  
-  .Creée_vos_formations_avec_Klivio {
-  }
-  
-  .A_propos_de_Klivio {
-  }
-  
-  .Nous_contacte {
-  }
-  
-  footer {
-  }
-  
-  .Mentions_légales {
-  }
-  
-  .Coordonnées {
+  @media (max-width: 420px) {
+    .contenuA1 {
+      grid-template-columns: 1fr;
+    }
   }
