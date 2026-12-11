@@ -602,16 +602,18 @@ nav.navigation-principale {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
   align-items: center;
+  align-content: center;
   gap: clamp(36px, 3.8vw, 64px);
   background: var(--fond-clair);
 }
 
 .Les_aventages_Klivio > h2,
-.Les_aventages_Klivio > p {
+.Les_aventages_Klivio > .avantages-liste {
   grid-column: 1;
 }
 
 .Les_aventages_Klivio > h2 {
+  grid-row: 1;
   margin: 0 0 28px;
   font-size: clamp(28px, 2.5vw, 40px);
   font-weight: 800;
@@ -619,9 +621,21 @@ nav.navigation-principale {
   text-transform: uppercase;
 }
 
-.Les_aventages_Klivio > p,
-.Creée_vos_formations_avec_Klivio > p {
-  margin: 12px 0;
+.Les_aventages_Klivio > .avantages-liste,
+.Creée_vos_formations_avec_Klivio > .avantages-liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.Les_aventages_Klivio > .avantages-liste {
+  grid-column: 1;
+  grid-row: 2;
+  row-gap: 16px;
+}
+
+.avantages-liste li {
   display: flex;
   align-items: flex-start;
   gap: clamp(24px, 2.4vw, 40px);
@@ -629,9 +643,7 @@ nav.navigation-principale {
   line-height: 1.35;
 }
 
-/* Resserre la liste d’avantages tout en gardant un interligne de 28 px. */
-.Les_aventages_Klivio > p {
-  margin: 8px 0;
+.Les_aventages_Klivio > .avantages-liste li {
   line-height: 1.4;
 }
 
@@ -652,7 +664,7 @@ nav.navigation-principale {
   aspect-ratio: 1.54;
   max-height: 470px;
   grid-column: 2;
-  grid-row: 1 / span 7;
+  grid-row: 1 / span 2;
   align-self: center;
   object-fit: cover;
 }
@@ -667,22 +679,29 @@ nav.navigation-principale {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
+  align-content: center;
   gap: clamp(36px, 3.8vw, 64px);
   color: var(--bleu-nuit);
   background: var(--vert-klivio);
 }
 
 .Creée_vos_formations_avec_Klivio > h2,
-.Creée_vos_formations_avec_Klivio > p {
+.Creée_vos_formations_avec_Klivio > .avantages-liste {
   grid-column: 2;
 }
 
 .Creée_vos_formations_avec_Klivio > h2 {
+  grid-row: 1;
   margin: 0 0 24px;
   font-size: clamp(26px, 2.4vw, 40px);
   font-weight: 800;
   line-height: 1.15;
   text-transform: uppercase;
+}
+
+.Creée_vos_formations_avec_Klivio > .avantages-liste {
+  grid-row: 2;
+  row-gap: 24px;
 }
 
 .Creée_vos_formations_avec_Klivio > img {
@@ -691,7 +710,7 @@ nav.navigation-principale {
   aspect-ratio: 1.5;
   max-height: 500px;
   grid-column: 1;
-  grid-row: 1 / span 6;
+  grid-row: 1 / span 2;
   align-self: center;
   object-fit: cover;
 }
@@ -1023,9 +1042,12 @@ footer .Coordonnées img {
     max-height: 360px;
   }
 
+  .Les_aventages_Klivio > h2,
+  .Les_aventages_Klivio > .avantages-liste,
   .Creée_vos_formations_avec_Klivio > h2,
-  .Creée_vos_formations_avec_Klivio > p {
+  .Creée_vos_formations_avec_Klivio > .avantages-liste {
     grid-column: 1;
+    grid-row: auto;
   }
 
   .A_propos_de_Klivio > h2,
