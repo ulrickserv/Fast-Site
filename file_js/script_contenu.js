@@ -11,3 +11,12 @@ etoilesA2[0].textContent = "★★★★★";
 etoilesA2[1].textContent = "★★★★★";
 etoilesA2[2].textContent = "★★★★☆";
 etoilesA2[3].textContent = "★★★★☆";
+
+const navigation = document.querySelector(".navigation-principale");
+const menuToggle = document.querySelector(".nav-toggle");
+
+menuToggle?.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("menu-open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
+});

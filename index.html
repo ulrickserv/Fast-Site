@@ -13,18 +13,23 @@
 <header>
     <nav class="navigation-principale">
         <img src="imag_png/logo.png" alt="Logo Klivio">
-        <a class="nav-link" href="#formations-populaires">Les formations</a>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="navigation-menu" id="navigation-menu">
+            <a class="nav-link" href="#formations-populaires">Les formations</a>
 
-        <div class="search-box">
-            <label class="sr-only" for="recherche">Rechercher une formation</label>
-            <input type="search" id="recherche" placeholder="Rechercher">
-            <button type="button" aria-label="Lancer la recherche">
-                <img src="icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
-            </button>
-        </div>
-        <div class="account-actions">
-            <button class="btn-login" type="button">Connexion</button>
-            <button class="btn-signup" type="button">Inscription</button>
+            <div class="search-box">
+                <label class="sr-only" for="recherche">Rechercher une formation</label>
+                <input type="search" id="recherche" placeholder="Rechercher">
+                <button type="button" aria-label="Lancer la recherche">
+                    <img src="icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
+                </button>
+            </div>
+            <div class="account-actions">
+                <button class="btn-login" type="button">Connexion</button>
+                <button class="btn-signup" type="button">Inscription</button>
+            </div>
         </div>
     </nav>
     </header>
@@ -239,7 +244,7 @@
     <input type="text" id="email" placeholder="Email">
 
     <label for="msg_client"></label>
-    <textarea id="msg_client" name="msg_client" maxlength="500" rows="5" ></textarea>
+    <textarea id="msg_client" name="msg_client" maxlength="500" rows="5" placeholder="Votre message"></textarea>
 
     <button type="button">Envoyer</button>
 </section>
