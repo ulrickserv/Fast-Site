@@ -1052,3 +1052,39 @@ footer .Coordonnées img {
     gap: 12px;
   }
 }
+
+/* Ajustements de compatibilité avec les règles de départ du fichier */
+.search-box #recherche {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  padding: 0 12px;
+  color: #ffffff;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+
+.contenuA1,
+.contenuA2 {
+  display: grid;
+}
+
+.contenuA1 article > img,
+.contenuA2 article > img {
+  height: clamp(150px, 12.2vw, 260px);
+}
+
+.contenuA1 article > p:first-of-type,
+.contenuA2 article > p:first-of-type {
+  top: auto;
+  right: auto;
+}
+
+@media (max-width: 600px) {
+  .contenuA1 article > img,
+  .contenuA2 article > img {
+    height: auto;
+    aspect-ratio: 1.5;
+  }
+}
