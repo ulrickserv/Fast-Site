@@ -624,7 +624,7 @@ nav.navigation-principale {
   margin: 12px 0;
   display: flex;
   align-items: flex-start;
-  gap: 20px;
+  gap: clamp(24px, 2.4vw, 40px);
   font-size: clamp(15px, 1.2vw, 20px);
   line-height: 1.35;
 }
