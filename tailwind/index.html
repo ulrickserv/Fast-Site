@@ -10,25 +10,27 @@
     <link rel="stylesheet" href="tailwind.css">
 </head>
 <body>
-<header>
-    <nav class="navigation-principale">
-        <img src="../imag_png/logo.png" alt="Logo Klivio">
-        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
-            <span></span><span></span><span></span>
+<header class="bg-slate-950 text-white shadow-md">
+    <nav class="navigation-principale relative mx-auto flex w-[92%] max-w-[1510px] flex-wrap items-center justify-between gap-4 py-3 md:min-h-20 md:flex-nowrap md:gap-8 md:py-0">
+        <img class="w-16 md:w-[84px]" src="../imag_png/logo.png" alt="Logo Klivio">
+        <button class="nav-toggle flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md bg-transparent md:hidden" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
+            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
+            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
+            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
         </button>
-        <div class="navigation-menu" id="navigation-menu">
-            <a class="nav-link" href="#formations-populaires">Les formations</a>
+        <div class="navigation-menu hidden w-full grid-cols-1 gap-4 pb-3 md:grid md:w-auto md:flex-1 md:grid-cols-[auto_minmax(220px,1fr)_auto] md:items-center md:gap-8 md:pb-0" id="navigation-menu">
+            <a class="nav-link text-sm text-white no-underline hover:text-emerald-300" href="#formations-populaires">Les formations</a>
 
-            <div class="search-box">
+            <div class="search-box flex h-10 w-full min-w-0 items-center rounded-md border border-white md:max-w-[470px] md:justify-self-center">
                 <label class="sr-only" for="recherche">Rechercher une formation</label>
-                <input type="search" id="recherche" placeholder="Rechercher">
-                <button type="button" aria-label="Lancer la recherche">
-                    <img src="../icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
+                <input class="h-full min-w-0 flex-1 bg-transparent px-3 text-sm text-white outline-none placeholder:text-white" type="search" id="recherche" placeholder="Rechercher">
+                <button class="grid h-full w-10 flex-none place-items-center rounded-r-md bg-transparent p-0 hover:bg-white/10" type="button" aria-label="Lancer la recherche">
+                    <img class="h-5 w-5" src="../icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
                 </button>
             </div>
-            <div class="account-actions">
-                <button class="btn-login" type="button">Connexion</button>
-                <button class="btn-signup" type="button">Inscription</button>
+            <div class="account-actions flex flex-wrap items-center gap-2 md:flex-nowrap md:gap-4">
+                <button class="btn-login min-h-10 min-w-24 rounded-md bg-white px-4 text-sm font-medium text-slate-900 transition-colors hover:bg-slate-200" type="button">Connexion</button>
+                <button class="btn-signup min-h-10 min-w-24 rounded-md bg-gradient-to-r from-emerald-400 to-cyan-400 px-4 text-sm font-medium text-slate-900 transition-opacity hover:opacity-90" type="button">Inscription</button>
             </div>
         </div>
     </nav>

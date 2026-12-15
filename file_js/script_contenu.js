@@ -14,9 +14,11 @@ etoilesA2[3].textContent = "★★★★☆";
 
 const navigation = document.querySelector(".navigation-principale");
 const menuToggle = document.querySelector(".nav-toggle");
+const navigationMenu = document.querySelector("#navigation-menu");
 
 menuToggle?.addEventListener("click", () => {
     const isOpen = navigation.classList.toggle("menu-open");
+    navigationMenu?.classList.toggle("hidden", !isOpen);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
 });
