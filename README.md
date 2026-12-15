@@ -5,7 +5,7 @@ Site vitrine réalisé dans le cadre d’un exercice d’intégration web, à pa
 ## Pages publiées
 
 - [Version HTML/CSS](https://ulrickserv.github.io/Fast-Site/)
-- [Version Tailwind]()
+- [Version Tailwind](https://ulrickserv.github.io/Fast-Site/tailwind/)
 
 ## Fichiers du projet
 
