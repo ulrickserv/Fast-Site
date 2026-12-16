@@ -1,3 +1,0 @@
-cd ~/Bootcamp_Epitech/Fast-Site
-npm init -y
-npm install -D tailwindcss@3.4.17
