@@ -13,12 +13,12 @@
 
 <header class="bg-klivio-navy text-white shadow-sm">
     <nav class="navigation-principale relative mx-auto flex w-[92%] max-w-7xl flex-wrap items-center justify-between gap-4 py-3 lg:min-h-20 lg:flex-nowrap lg:gap-8 lg:py-0">
-        <img class="w-16 shrink-0 md:w-20" src="../imag_png/logo.png" alt="Logo Klivio">
-        <button class="nav-toggle flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md bg-transparent lg:hidden" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
-            <span class="block h-0.5 w-[22px] rounded bg-white"></span><span class="block h-0.5 w-[22px] rounded bg-white"></span><span class="block h-0.5 w-[22px] rounded bg-white"></span>
+        <img class="contrast-150 w-16 shrink-0 md:w-20" src="../imag_png/logo.png" alt="Logo Klivio">
+        <button class="nav-toggle group flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md bg-transparent transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-green lg:hidden" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
+            <span class="block h-0.5 w-[22px] origin-center rounded bg-white transition-transform duration-200 group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45 motion-reduce:transition-none"></span><span class="block h-0.5 w-[22px] rounded bg-white transition-opacity duration-200 group-aria-expanded:opacity-0 motion-reduce:transition-none"></span><span class="block h-0.5 w-[22px] origin-center rounded bg-white transition-transform duration-200 group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45 motion-reduce:transition-none"></span>
         </button>
-        <div class="navigation-menu hidden w-full flex-col gap-4 pb-3 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:pb-0" id="navigation-menu">
-            <a class="nav-link text-sm font-medium text-white no-underline transition-colors hover:text-klivio-green" href="#formations-populaires">Les formations</a>
+        <div class="navigation-menu hidden w-full flex flex-col gap-5 border-t border-white/15 py-5 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:border-t-0 lg:py-0" id="navigation-menu">
+            <a class="nav-link rounded-md px-3 py-2 text-sm font-medium text-white no-underline transition-colors hover:bg-white/5 hover:text-klivio-green" href="#formations-populaires">Les formations</a>
 
             <div class="search-box flex h-10 w-full min-w-0 items-center rounded-md border border-white/60 focus-within:border-klivio-green lg:max-w-[390px] lg:flex-1">
                 <label class="sr-only" for="recherche">Rechercher une formation</label>
@@ -27,18 +27,18 @@
                     <img class="h-5 w-5" src="../icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
                 </button>
             </div>
-            <div class="account-actions flex flex-wrap items-center gap-2 sm:flex-nowrap lg:gap-3">
-                <button class="btn-login min-h-10 rounded-md bg-white px-4 text-sm font-semibold text-klivio-navy transition-colors hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-green" type="button">Connexion</button>
-                <button class="btn-signup min-h-10 rounded-md bg-gradient-to-r from-klivio-green to-klivio-turquoise px-4 text-sm font-semibold text-klivio-navy transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" type="button">Inscription</button>
+            <div class="account-actions grid w-full grid-cols-2 gap-3 lg:flex lg:w-auto lg:items-center lg:gap-3">
+                <button class="btn-login min-h-10 w-full rounded-md bg-white px-4 text-sm font-semibold text-klivio-navy transition-colors hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-green lg:w-auto" type="button">Connexion</button>
+                <button class="btn-signup min-h-10 w-full rounded-md bg-gradient-to-r from-klivio-green to-klivio-turquoise px-4 text-sm font-semibold text-klivio-navy transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white lg:w-auto" type="button">Inscription</button>
             </div>
         </div>
     </nav>
     </header>
 
 <main>
-<section class="hero group relative isolate grid min-h-[280px] place-items-center overflow-hidden bg-gradient-to-r from-klivio-green to-klivio-turquoise px-5 py-12 text-center sm:min-h-[340px] md:min-h-[400px] lg:min-h-[460px]">
+<section class="hero group relative isolate flex min-h-[280px] flex-col items-center justify-center overflow-hidden bg-gradient-to-r from-klivio-green to-klivio-turquoise px-5 py-12 text-center sm:min-h-[340px] md:min-h-[400px] lg:min-h-[460px]">
         <h1 class="relative z-10 max-w-5xl text-3xl font-extrabold uppercase leading-tight tracking-tight text-klivio-navy sm:text-4xl lg:text-5xl">KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
-        <p class="relative z-10 mt-4 max-w-3xl text-sm font-medium uppercase leading-relaxed text-klivio-navy sm:text-base lg:text-lg">Les meilleures formations sur le développement personnel</p>
+        <p class="relative z-10 mt-2 max-w-3xl text-sm font-medium uppercase leading-relaxed text-klivio-navy sm:text-base lg:text-lg">Les meilleures formations sur le développement personnel</p>
         <img class="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover opacity-50 transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none" src="../imag_png/bg-header.png" alt="Photo bureaux">
         <button class="relative z-10 mt-7 rounded-lg bg-white px-6 py-3 font-semibold text-klivio-navy shadow-md transition duration-300 hover:-translate-y-1 hover:bg-slate-100 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none" type="button">En savoir plus</button>
     </section>

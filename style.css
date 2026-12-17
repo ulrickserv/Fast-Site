@@ -400,7 +400,7 @@ nav.navigation-principale {
 
 .hero h1 {
   max-width: 1100px;
-  margin: 0 0 12px;
+  margin: 0 0 4px;
   font-size: clamp(28px, 3.2vw, 48px);
   font-weight: 800;
   line-height: 1.08;
@@ -1171,6 +1171,11 @@ footer .Coordonnées img {
 
   .avie {
     text-align: center;
+  }
+
+  .avie > img {
+    margin-right: auto;
+    margin-left: auto;
   }
 
   .avie p {
