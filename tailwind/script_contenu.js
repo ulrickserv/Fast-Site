@@ -16,13 +16,35 @@ const menuButton = document.querySelector(".nav-toggle");
 const navigationMenu = document.querySelector("#navigation-menu");
 
 if (menuButton && navigationMenu) {
-  menuButton.addEventListener("click", () => {
-    const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
-    menuButton.setAttribute("aria-expanded", String(!isExpanded));
-    navigationMenu.classList.toggle("hidden", isExpanded);
+  const setMenuOpen = (isOpen) => {
+    menuButton.setAttribute("aria-expanded", String(isOpen));
     menuButton.setAttribute(
       "aria-label",
-      isExpanded ? "Ouvrir le menu" : "Fermer le menu"
+      isOpen ? "Fermer le menu" : "Ouvrir le menu"
     );
+    navigationMenu.classList.toggle("hidden", !isOpen);
+  };
+
+  menuButton.addEventListener("click", () => {
+    const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+    setMenuOpen(!isExpanded);
+  });
+
+  navigationMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      menuButton.getAttribute("aria-expanded") === "true"
+    ) {
+      setMenuOpen(false);
+      menuButton.focus();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 1024) setMenuOpen(false);
   });
 }

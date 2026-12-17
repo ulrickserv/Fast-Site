@@ -876,10 +876,9 @@ footer::before {
   height: 14px;
   width: 100vw;
   position: relative;
-  left: 50%;
+  left: calc(50% - 50vw);
   grid-column: 1 / -1;
   margin: 0 0 58px;
-  transform: translateX(-50%);
   background: linear-gradient(90deg, var(--vert-klivio), var(--turquoise-klivio));
 }
 
@@ -1212,18 +1211,21 @@ footer .Coordonnées img {
     justify-content: center;
   }
 
-  .footer-actions,
-  .footer-bottom {
-    display: none;
+  .footer-actions {
+    align-items: center;
   }
 
   .footer-bottom {
-    align-items: flex-start;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
     flex-direction: column;
+    text-align: center;
   }
 
   .footer-socials {
     flex-wrap: wrap;
+    justify-content: center;
     gap: 12px;
   }
 }
