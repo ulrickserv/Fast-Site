@@ -1209,12 +1209,30 @@ footer .Coordonnées img {
 
   footer > .Mentions_légales,
   footer > .Coordonnées {
-    width: 100%;
+    width: min(100%, 320px);
+    justify-self: center;
+    text-align: center;
+  }
+
+  footer > .Mentions_légales h4,
+  footer > .Coordonnées h4 {
+    margin: 0 0 14px;
+    text-align: center;
+  }
+
+  footer > .Mentions_légales p {
+    margin: 8px 0;
     text-align: center;
   }
 
   footer .Coordonnées p {
+    width: 100%;
     justify-content: center;
+    text-align: center;
+  }
+
+  footer .Coordonnées p span {
+    text-align: center;
   }
 
   .footer-actions,
