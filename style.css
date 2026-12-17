@@ -1195,11 +1195,17 @@ footer .Coordonnées img {
   }
 
   footer {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    row-gap: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
     padding: 0 7% 32px;
     text-align: center;
+  }
+
+  footer::before {
+    left: 0;
+    margin-bottom: 8px;
   }
 
   footer > img {
@@ -1210,7 +1216,9 @@ footer .Coordonnées img {
   footer > .Mentions_légales,
   footer > .Coordonnées {
     width: min(100%, 320px);
-    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
   }
 
@@ -1227,11 +1235,17 @@ footer .Coordonnées img {
 
   footer .Coordonnées p {
     width: 100%;
+    display: grid;
+    grid-template-columns: 20px max-content;
     justify-content: center;
+    align-items: center;
     text-align: center;
   }
 
-  footer .Coordonnées p span {
+  footer .Coordonnées p span,
+  footer .Coordonnées p img,
+  footer .Coordonnées .phone-icon {
+    justify-self: center;
     text-align: center;
   }
 
