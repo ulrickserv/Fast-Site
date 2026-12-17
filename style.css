@@ -1210,7 +1210,7 @@ footer .Coordonnées img {
 
   footer > img {
     width: min(180px, 70%);
-    justify-self: center;
+    align-self: center;
   }
 
   footer > .Mentions_légales,
