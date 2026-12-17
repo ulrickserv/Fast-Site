@@ -3,171 +3,168 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site-Tailwind</title>
+    <title>Site-Klivio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="tailwind.css">
 </head>
-<body>
-
-<header class="bg-slate-950 text-white shadow-md">
-    <nav class="navigation-principale relative mx-auto flex w-[92%] max-w-[1510px] flex-wrap items-center justify-between gap-4 py-3 md:min-h-20 md:flex-nowrap md:gap-8 md:py-0">
-        <img class="w-16 md:w-[84px]" src="../imag_png/logo.png" alt="Logo Klivio">
-        <button class="nav-toggle flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md bg-transparent md:hidden" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
-            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
-            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
-            <span class="block h-0.5 w-[22px] rounded bg-white"></span>
+<body class="bg-white font-montserrat text-klivio-navy antialiased">
+<header class="bg-klivio-navy text-white shadow-sm">
+    <nav class="navigation-principale relative mx-auto flex w-[92%] max-w-7xl flex-wrap items-center justify-between gap-4 py-3 lg:min-h-20 lg:flex-nowrap lg:gap-8 lg:py-0">
+        <img class="w-16 shrink-0 md:w-20" src="../imag_png/logo.png" alt="Logo Klivio">
+        <button class="nav-toggle flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-md bg-transparent lg:hidden" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation-menu">
+            <span class="block h-0.5 w-[22px] rounded bg-white"></span><span class="block h-0.5 w-[22px] rounded bg-white"></span><span class="block h-0.5 w-[22px] rounded bg-white"></span>
         </button>
-        <div class="navigation-menu hidden w-full grid-cols-1 gap-4 pb-3 md:grid md:w-auto md:flex-1 md:grid-cols-[auto_minmax(220px,1fr)_auto] md:items-center md:gap-8 md:pb-0" id="navigation-menu">
-            <a class="nav-link text-sm text-white no-underline hover:text-emerald-300" href="#formations-populaires">Les formations</a>
+        <div class="navigation-menu hidden w-full flex-col gap-4 pb-3 lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:pb-0" id="navigation-menu">
+            <a class="nav-link text-sm font-medium text-white no-underline transition-colors hover:text-klivio-green" href="#formations-populaires">Les formations</a>
 
-            <div class="search-box flex h-10 w-full min-w-0 items-center rounded-md border border-white md:max-w-[470px] md:justify-self-center">
+            <div class="search-box flex h-10 w-full min-w-0 items-center rounded-md border border-white/60 focus-within:border-klivio-green lg:max-w-[390px] lg:flex-1">
                 <label class="sr-only" for="recherche">Rechercher une formation</label>
-                <input class="h-full min-w-0 flex-1 bg-transparent px-3 text-sm text-white outline-none placeholder:text-white" type="search" id="recherche" placeholder="Rechercher">
-                <button class="grid h-full w-10 flex-none place-items-center rounded-r-md bg-transparent p-0 hover:bg-white/10" type="button" aria-label="Lancer la recherche">
+                <input class="h-full min-w-0 flex-1 bg-transparent px-3 text-sm text-white outline-none placeholder:text-white/70" type="search" id="recherche" placeholder="Rechercher">
+                <button class="grid h-full w-10 shrink-0 place-items-center rounded-r-md bg-transparent hover:bg-white/10" type="button" aria-label="Lancer la recherche">
                     <img class="h-5 w-5" src="../icons/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
                 </button>
             </div>
-            <div class="account-actions flex flex-wrap items-center gap-2 md:flex-nowrap md:gap-4">
-                <button class="btn-login min-h-10 min-w-24 rounded-md bg-white px-4 text-sm font-medium text-slate-900 transition-colors hover:bg-slate-200" type="button">Connexion</button>
-                <button class="btn-signup min-h-10 min-w-24 rounded-md bg-gradient-to-r from-emerald-400 to-cyan-400 px-4 text-sm font-medium text-slate-900 transition-opacity hover:opacity-90" type="button">Inscription</button>
+            <div class="account-actions flex flex-wrap items-center gap-2 sm:flex-nowrap lg:gap-3">
+                <button class="btn-login min-h-10 rounded-md bg-white px-4 text-sm font-semibold text-klivio-navy transition-colors hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-green" type="button">Connexion</button>
+                <button class="btn-signup min-h-10 rounded-md bg-gradient-to-r from-klivio-green to-klivio-turquoise px-4 text-sm font-semibold text-klivio-navy transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" type="button">Inscription</button>
             </div>
         </div>
     </nav>
     </header>
 
 <main>
-<section class="bg-gradient-to-r from-emerald-400 to-cyan-500 hero group relative isolate flex min-h-[300px] flex-col items-center justify-center overflow-hidden px-6 py-16 text-center md:min-h-[420px]">
-        <h1>KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
-        <p>Les meilleures formations sur le développement personnel</p>
-        <img class="opacity-50 absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none" src="../imag_png/bg-header.png" alt="Photo bureaux">
-        <button type="button">En savoir plus</button>
+<section class="hero group relative isolate grid min-h-[280px] place-items-center overflow-hidden bg-gradient-to-r from-klivio-green to-klivio-turquoise px-5 py-12 text-center sm:min-h-[340px] md:min-h-[400px] lg:min-h-[460px]">
+        <h1 class="relative z-10 max-w-5xl text-3xl font-extrabold uppercase leading-tight tracking-tight text-klivio-navy sm:text-4xl lg:text-5xl">KLIVIO, L’ALLIÉ DE VOTRE PROGRESSION</h1>
+        <p class="relative z-10 mt-4 max-w-3xl text-sm font-medium uppercase leading-relaxed text-klivio-navy sm:text-base lg:text-lg">Les meilleures formations sur le développement personnel</p>
+        <img class="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover opacity-50 transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none" src="../imag_png/bg-header.png" alt="Photo bureaux">
+        <button class="relative z-10 mt-7 rounded-lg bg-white px-6 py-3 font-semibold text-klivio-navy shadow-md transition duration-300 hover:-translate-y-1 hover:bg-slate-100 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none" type="button">En savoir plus</button>
     </section>
 
-<section class="contenuA1" id="formations-populaires">
-        <h2>Les formations populaires</h2>
+<section class="contenuA1 grid grid-cols-1 gap-5 px-5 py-10 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6 lg:px-[7%] lg:py-14 bg-white text-klivio-navy" id="formations-populaires">
+        <h2 class="col-span-full mb-1 text-2xl font-extrabold capitalize tracking-tight sm:text-3xl">Les formations populaires</h2>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-klivio-navy px-3 py-1 text-sm font-bold text-white shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Parler en public</h3>
-        <p>Sonia Lefèvre | Coach prise de parole</p>
-        <span class="etoiles"></span>
-        <p>Gagnez en aisance et captez votre auditoire.</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-klivio-navy">Parler en public</h3>
+        <p class="px-4 text-xs text-slate-500">Sonia Lefèvre | Coach prise de parole</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-slate-600">Gagnez en aisance et captez votre auditoire.</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-klivio-navy px-3 py-1 text-sm font-bold text-white shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Gérer le stress</h3>
-        <p>Lucie Garner | Formatrice</p>
-        <span class="etoiles"></span>
-        <p>Apprenez à rester serein face aux défis.</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-klivio-navy">Gérer le stress</h3>
+        <p class="px-4 text-xs text-slate-500">Lucie Garner | Formatrice</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-slate-600">Apprenez à rester serein face aux défis.</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-klivio-navy px-3 py-1 text-sm font-bold text-white shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Travailler en équipe</h3>
-        <p>David Moreau | Expert</p>
-        <span class="etoiles"></span>
-        <p>Collaborez efficacement, même à distance.</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-klivio-navy">Travailler en équipe</h3>
+        <p class="px-4 text-xs text-slate-500">David Moreau | Expert</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-slate-600">Collaborez efficacement, même à distance.</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-klivio-navy px-3 py-1 text-sm font-bold text-white shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Gérer son temps</h3>
-        <p>Claire Dumas | Coach organisation</p>
-        <span class="etoiles"></span>
-        <p>Optimisez vos journées et gagnez en efficacité.</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-klivio-navy">Gérer son temps</h3>
+        <p class="px-4 text-xs text-slate-500">Claire Dumas | Coach organisation</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-slate-600">Optimisez vos journées et gagnez en efficacité.</p>
     </article>
-    <button type="button">Voir plus de formastions</button>
+    <button class="col-span-full justify-self-center rounded-md bg-klivio-green px-5 py-3 text-sm font-bold text-klivio-navy shadow-sm transition hover:bg-klivio-turquoise focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-navy" type="button">Voir plus de formastions</button>
 </section>
 
-<section class="contenuA2" id="formations-recentes">
-    <h2>Les formations récentes</h2>
+<section class="contenuA2 grid grid-cols-1 gap-5 px-5 py-10 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6 lg:px-[7%] lg:py-14 bg-klivio-navy text-white" id="formations-recentes">
+    <h2 class="col-span-full mb-1 text-2xl font-extrabold capitalize tracking-tight sm:text-3xl">Les formations récentes</h2>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-white/10 bg-white/5 shadow-sm transition duration-300 hover:-translate-y-1 hover:bg-white/10 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-white px-3 py-1 text-sm font-bold text-klivio-navy shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Mieux communiquer</h3>
-        <p>Julien Martel | Coach en comm.</p>
-        <span class="etoiles"></span>
-        <p>Améliorez voz échenges et votre impact relationnel</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-white">Mieux communiquer</h3>
+        <p class="px-4 text-xs text-white/70">Julien Martel | Coach en comm.</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-white/80">Améliorez voz échenges et votre impact relationnel</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-white/10 bg-white/5 shadow-sm transition duration-300 hover:-translate-y-1 hover:bg-white/10 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-white px-3 py-1 text-sm font-bold text-klivio-navy shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Metriser ses émotions</h3>
-        <p>Amel Benali | Psy.du travail</p>
-        <span class="etoiles"></span>
-        <p>Developer calme et intelligence émotionnelle</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-white">Metriser ses émotions</h3>
+        <p class="px-4 text-xs text-white/70">Amel Benali | Psy.du travail</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-white/80">Developer calme et intelligence émotionnelle</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-white/10 bg-white/5 shadow-sm transition duration-300 hover:-translate-y-1 hover:bg-white/10 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-white px-3 py-1 text-sm font-bold text-klivio-navy shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Résoudre les problémes</h3>
-        <p>Thomas Riviér | Expert</p>
-        <span class="etoiles"></span>
-        <p>Analysez, décideze et trouver des solustion durables</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-white">Résoudre les problémes</h3>
+        <p class="px-4 text-xs text-white/70">Thomas Riviér | Expert</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-white/80">Analysez, décideze et trouver des solustion durables</p>
     </article>
 
-    <article>
-        <img src="../imag_png/img-course.png" alt="">
-        <p>
+    <article class="group relative min-w-0 overflow-hidden rounded-xl border border-white/10 bg-white/5 shadow-sm transition duration-300 hover:-translate-y-1 hover:bg-white/10 hover:shadow-xl">
+        <img class="h-40 w-full bg-klivio-green object-cover" src="../imag_png/img-course.png" alt="">
+        <p class="absolute right-3 top-3 rounded-full bg-white px-3 py-1 text-sm font-bold text-klivio-navy shadow-md">
             <span class="montant">15,99</span>
             <span class="devise">€</span>
             <del>60€</del>
         </p>
-        <h3>Leadership positif</h3>
-        <p>Marc Nguyen | Consulant</p>
-        <span class="etoiles"></span>
-        <p>Inspierz, motivez et fédéerz votre équipe</p>
+        <h3 class="mb-1 px-4 pt-3 font-bold text-white">Leadership positif</h3>
+        <p class="px-4 text-xs text-white/70">Marc Nguyen | Consulant</p>
+        <span class="etoiles block px-4 pb-2 text-amber-400" aria-label="Note du cours"></span>
+        <p class="px-4 pb-4 text-sm leading-relaxed text-white/80">Inspierz, motivez et fédéerz votre équipe</p>
         </article>
-        <button type="button">Voir plus de formastions</button>
+        <button class="col-span-full justify-self-center rounded-md bg-klivio-green px-5 py-3 text-sm font-bold text-klivio-navy shadow-sm transition hover:bg-klivio-turquoise focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-navy" type="button">Voir plus de formastions</button>
 </section>
 
-<section class="mid-page" id="avis-clients">
-    <h2>AVIS CLIENTS</h2>
+<section class="mid-page grid gap-8 bg-white px-5 py-12 sm:px-8 lg:px-[7%]" id="avis-clients">
+    <h2 class="text-center text-2xl font-extrabold tracking-tight sm:text-3xl">AVIS CLIENTS</h2>
 
-    <div class="avis_container">
-        <div class="avie">
-        <img src="../imag_png/juliette.png" alt="Photo de Juliette">
-        <h3>Juliette</h3>
-        <div class="etoiles">★★★★★</div>
-        <p>
+    <div class="avis_container grid gap-6 md:grid-cols-2 lg:gap-10">
+        <div class="avie rounded-xl border border-slate-100 bg-klivio-paper p-6 shadow-sm">
+        <img class="h-16 w-16 rounded-full object-cover ring-4 ring-white" src="../imag_png/juliette.png" alt="Photo de Juliette">
+        <h3 class="mt-3 font-bold">Juliette</h3>
+        <div class="etoiles text-amber-400" aria-label="5 étoiles">★★★★★</div>
+        <p class="mt-3 text-sm leading-6 text-slate-600">
         J'ai trouvé le parcours très bien structuré : vidéos courtes,
         quizzes pertinents et projets pratiques qui m'ont permis d'appliquer
         immédiatement les notions. L'interface est claire et la progression
@@ -175,11 +172,11 @@
         </p>
     </div>
 
-    <div class="avie">
-        <img src="../imag_png/camille.png" alt="Photo de Camille">
-        <h3>Camille</h3>
-        <div class="etoiles">★★★★★</div>
-        <p>
+    <div class="avie rounded-xl border border-slate-100 bg-klivio-paper p-6 shadow-sm">
+        <img class="h-16 w-16 rounded-full object-cover ring-4 ring-white" src="../imag_png/camille.png" alt="Photo de Camille">
+        <h3 class="mt-3 font-bold">Camille</h3>
+        <div class="etoiles text-amber-400" aria-label="5 étoiles">★★★★★</div>
+        <p class="mt-3 text-sm leading-6 text-slate-600">
         Bon équilibre entre théorie et pratique. Les chapitres sont détaillés,
         et le support et les corrections automatiques ont vraiment aidé.
         Idéal pour démarrer et progresser rapidement.
@@ -188,76 +185,76 @@
     </div>
     </section>
 
-<section class="Les_aventages_Klivio">
+<section class="Les_aventages_Klivio grid grid-cols-1 items-center gap-7 bg-klivio-paper px-5 py-10 sm:px-8 md:grid-cols-2 md:gap-10 lg:px-[7%] lg:py-16">
     <div class="section-copy">
-        <h2>LES AVANTAGES KLIVIO</h2>
-        <ul class="avantages-liste">
-            <li><img class="feature-icon" src="../icons/arrow_outward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Suivi de sa progression</span></li>
-            <li><img class="feature-icon" src="../icons/edit_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Exercices et QCM pour la mise en pratique</span></li>
-            <li><img class="feature-icon" src="../icons/download_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Possibilité de télécharger ou imprimer les formations</span></li>
-            <li><img class="feature-icon" src="../icons/star_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Contenu qualitatif et vérifié</span></li>
-            <li><img class="feature-icon" src="../icons/update_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Suivi en autonomie, 24 h/24, 7 j/7</span></li>
-            <li><img class="feature-icon" src="../icons/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Espaces d’échanges dédiés pour poser ses questions sur les formations</span></li>
+        <h2 class="mb-6 text-2xl font-extrabold tracking-tight sm:text-3xl">LES AVANTAGES KLIVIO</h2>
+        <ul class="avantages-liste grid gap-3">
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/arrow_outward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Suivi de sa progression</span></li>
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/edit_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Exercices et QCM pour la mise en pratique</span></li>
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/download_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Possibilité de télécharger ou imprimer les formations</span></li>
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/star_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Contenu qualitatif et vérifié</span></li>
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/update_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Suivi en autonomie, 24 h/24, 7 j/7</span></li>
+            <li class="flex items-start gap-3 text-sm leading-6 text-slate-700"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Espaces d’échanges dédiés pour poser ses questions sur les formations</span></li>
         </ul>
     </div>
-    <img src="../imag_png/avantages.png" alt="Photo d'une personne">
+    <img class="h-full max-h-[360px] min-h-56 w-full rounded-lg object-cover shadow-md" src="../imag_png/avantages.png" alt="Photo d'une personne">
 </section>
 
-<section class="Creée_vos_formations_avec_Klivio">
-    <div class="section-copy">
-        <h2>CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
-        <ul class="avantages-liste">
-            <li><img class="feature-icon" src="../icons/hand-holding-dollar-solid.png" alt=""><span>Commission unique, au pourcentage sur les ventes</span></li>
-            <li><img class="feature-icon" src="../icons/heart-solid.png" alt=""><span>Mise en avant sur la plateforme</span></li>
-            <li><img class="feature-icon" src="../icons/border_color_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Contrôle total sur le cours : contenu, prix</span></li>
-            <li>
-                <img class="feature-icon" src="../icons/settings_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
+<section class="Creée_vos_formations_avec_Klivio grid grid-cols-1 items-center gap-6 bg-klivio-green px-5 py-9 text-klivio-navy sm:px-8 md:grid-cols-2 md:gap-10 lg:px-[7%] lg:py-14">
+    <div class="section-copy order-1 contents md:order-2 md:col-start-2 md:row-start-1 md:flex md:flex-col md:gap-5">
+        <h2 class="order-1 mb-2 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl md:order-none">CRÉEZ VOS FORMATIONS AVEC KLIVIO</h2>
+        <ul class="avantages-liste order-3 grid gap-3 md:order-none">
+            <li class="flex items-start gap-3 text-sm leading-5 text-klivio-navy"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/hand-holding-dollar-solid.png" alt=""><span>Commission unique, au pourcentage sur les ventes</span></li>
+            <li class="flex items-start gap-3 text-sm leading-5 text-klivio-navy"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/heart-solid.png" alt=""><span>Mise en avant sur la plateforme</span></li>
+            <li class="flex items-start gap-3 text-sm leading-5 text-klivio-navy"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/border_color_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Contrôle total sur le cours : contenu, prix</span></li>
+            <li class="flex items-start gap-3 text-sm leading-5 text-klivio-navy">
+                <img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/settings_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="">
                 <span>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc.</span>
             </li>
-            <li><img class="feature-icon" src="../icons/star_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Le professeur reste 100 % propriétaire de sa formation et conserve tous ses droits d’auteur.</span></li>
+            <li class="flex items-start gap-3 text-sm leading-5 text-klivio-navy"><img class="feature-icon mt-0.5 h-5 w-5 shrink-0 object-contain" src="../icons/star_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>Le professeur reste 100 % propriétaire de sa formation et conserve tous ses droits d’auteur.</span></li>
         </ul>
     </div>
-    <img src="../imag_png/become-author.png" alt="Photo d'une personne qui travail">
+    <img class="order-2 h-full max-h-[380px] min-h-56 w-full rounded-lg object-cover shadow-md md:order-1 md:col-start-1 md:row-start-1" src="../imag_png/become-author.png" alt="Photo d'une personne qui travail">
 </section>
 
 
-<section class="A_propos_de_Klivio">
+<section class="A_propos_de_Klivio grid grid-cols-1 items-center gap-5 bg-klivio-paper px-5 py-10 sm:px-8 md:grid-cols-2 md:gap-x-10 md:gap-y-4 md:px-[7%] md:py-14">
 
-    <h2>À PROPOS DE KLIVIO</h2>
-    <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative.
+    <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl md:col-start-1 md:row-start-1">À PROPOS DE KLIVIO</h2>
+    <p class="text-sm leading-6 text-slate-700 md:col-start-1 md:row-start-2">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative.
         Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu,
         reconnaissant la qualité de leur travail.
     </p>
-    <p>
+    <p class="text-sm leading-6 text-slate-700 md:col-start-1 md:row-start-3">
         Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets.
         La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent.
         Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités
         d'apprentissage de qualité.
     </p>
-    <img src="../imag_png/logo.png" alt="Image de Klivio">
+    <img class="h-64 w-full bg-klivio-navy object-contain p-10 md:col-start-2 md:row-span-3 md:row-start-1 md:h-full md:p-14" src="../imag_png/logo.png" alt="Image de Klivio">
 </section>
 
-<section class="Nous_contacte">
-    <h3>NOUS CONTACTER</h3>
+<section class="Nous_contacte grid grid-cols-1 gap-4 bg-white px-5 py-12 sm:grid-cols-2 sm:px-8 lg:px-[12%]">
+    <h3 class="col-span-full mb-2 text-center text-2xl font-extrabold tracking-tight sm:text-3xl">NOUS CONTACTER</h3>
 
-    <label for="name"></label>
-    <input type="text" id="name" placeholder="Nom">
+    <label class="sr-only" for="name"></label>
+    <input class="min-h-12 w-full rounded-md border border-slate-200 bg-klivio-navy px-4 py-3 text-sm text-white placeholder:text-white/80 focus:border-klivio-green focus:outline-none focus:ring-2 focus:ring-klivio-green/40" type="text" id="name" placeholder="Nom">
 
-    <label for="email"></label>
-    <input type="text" id="email" placeholder="Email">
+    <label class="sr-only" for="email"></label>
+    <input class="min-h-12 w-full rounded-md border border-slate-200 bg-klivio-navy px-4 py-3 text-sm text-white placeholder:text-white/80 focus:border-klivio-green focus:outline-none focus:ring-2 focus:ring-klivio-green/40" type="text" id="email" placeholder="Email">
 
-    <label for="msg_client"></label>
-    <textarea id="msg_client" name="msg_client" maxlength="500" rows="5" placeholder="Votre message"></textarea>
+    <label class="sr-only" for="msg_client"></label>
+    <textarea class="min-h-12 w-full rounded-md border border-slate-200 bg-klivio-navy px-4 py-3 text-sm text-white placeholder:text-white/80 focus:border-klivio-green focus:outline-none focus:ring-2 focus:ring-klivio-green/40 col-span-full min-h-36 resize-y" id="msg_client" name="msg_client" maxlength="500" rows="5" placeholder="Votre message"></textarea>
 
-    <button type="button">Envoyer</button>
+    <button class="col-span-full justify-self-center rounded-md bg-klivio-green px-8 py-3 font-bold text-klivio-navy shadow-sm transition hover:bg-klivio-turquoise focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-klivio-navy" type="button">Envoyer</button>
 </section>
 
 </main>
 
-<footer>
-    <img src="../imag_png/logo.png" alt="Image de Klivio">
+<footer class="grid grid-cols-2 gap-8 border-t-8 border-t-klivio-green bg-klivio-navy px-5 py-10 text-white sm:grid-cols-3 sm:px-8 lg:grid-cols-[1.2fr_1fr_1.5fr_auto] lg:px-[7%]">
+    <img class="w-32 self-start" src="../imag_png/logo.png" alt="Image de Klivio">
 
-    <div class="Mentions_légales">
+    <div class="Mentions_légales text-sm">
         <h4>Mentions légales</h4>
     <p>CGU</p>
     <p>CGV</p>
@@ -265,30 +262,30 @@
     <p>Contact</p>
     </div>
 
-    <div class="Coordonnées">
+    <div class="Coordonnées text-sm">
         <h4>Coordonnées</h4>
-        <p><img src="../icons/location_on_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>1 place de la République<br>75003 Paris</span></p>
-        <p><span class="phone-icon" aria-hidden="true">☎</span><span>01.02.03.04.05</span></p>
-        <p><img src="../icons/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>contact@klivio.fr</span></p>
+        <p class="mb-3 flex items-start gap-2"><img class="h-4 w-4 shrink-0" src="../icons/location_on_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>1 place de la République<br>75003 Paris</span></p>
+        <p class="mb-3 flex items-center gap-2"><span class="phone-icon" aria-hidden="true">☎</span><span>01.02.03.04.05</span></p>
+        <p class="mb-3 flex items-start gap-2"><img class="h-4 w-4 shrink-0" src="../icons/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""><span>contact@klivio.fr</span></p>
     </div>
 
-    <div class="footer-actions">
-        <button class="btn-login" type="button">Connexion</button>
-        <button class="btn-signup" type="button">Inscription</button>
+    <div class="footer-actions flex flex-col items-start gap-2">
+        <button class="btn-login rounded-md bg-white px-4 py-2 text-sm font-semibold text-klivio-navy transition hover:bg-slate-100" type="button">Connexion</button>
+        <button class="btn-signup rounded-md bg-gradient-to-r from-klivio-green to-klivio-turquoise px-4 py-2 text-sm font-semibold text-klivio-navy transition hover:opacity-90" type="button">Inscription</button>
     </div>
 
-    <div class="footer-bottom">
+    <div class="footer-bottom col-span-full flex flex-col gap-4 border-t border-klivio-green pt-5 text-xs sm:flex-row sm:items-center sm:justify-between">
     <p>© Klivio - 2025</p>
-    <div class="footer-socials">
+    <div class="footer-socials flex items-center gap-3">
         <span>Suivez-nous</span>
-        <img src="../icons/facebook-f-brands-solid.png" alt="Facebook">
-        <img src="../icons/x-twitter-brands-solid.png" alt="X">
-        <img src="../icons/instagram-brands-solid.png" alt="Instagram">
-        <img src="../icons/square-linkedin-brands-solid.png" alt="LinkedIn">
+        <img class="h-4 w-4" src="../icons/facebook-f-brands-solid.png" alt="Facebook">
+        <img class="h-4 w-4" src="../icons/x-twitter-brands-solid.png" alt="X">
+        <img class="h-4 w-4" src="../icons/instagram-brands-solid.png" alt="Instagram">
+        <img class="h-4 w-4" src="../icons/square-linkedin-brands-solid.png" alt="LinkedIn">
     </div>
     </div>
 
 </footer>
-<script src="../file_js/script_contenu.js"></script>
+<script src="script_contenu.js"></script>
 </body>
 </html>
