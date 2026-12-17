@@ -1207,20 +1207,19 @@ footer .Coordonnées img {
     justify-self: center;
   }
 
+  footer > .Mentions_légales,
+  footer > .Coordonnées {
+    width: 100%;
+    text-align: center;
+  }
+
   footer .Coordonnées p {
     justify-content: center;
   }
 
-  .footer-actions {
-    align-items: center;
-  }
-
+  .footer-actions,
   .footer-bottom {
-    width: 100%;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    text-align: center;
+    display: none;
   }
 
   .footer-socials {
