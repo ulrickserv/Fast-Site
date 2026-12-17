@@ -157,9 +157,7 @@ button,
 }
 
 img {
-  display: block;
-  vertical-align: middle;
-  max-width: 100%;
+  display: block;  max-width: 100%;
   height: auto;
 }
 
