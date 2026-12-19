@@ -244,7 +244,7 @@
   --turquoise-klivio: #1bbbd2;
   --texte-klivio: #17243b;
   --fond-clair: #f4f4f4;
-  --jaune-etoile: #ffb900;
+  --jaune-etoile: #92400e;
 }
 
 body {
@@ -391,7 +391,7 @@ nav.navigation-principale {
 }
 
 .hero::before {
-  background: linear-gradient(105deg, rgb(55 213 143 / 82%), rgb(21 177 207 / 82%));
+  background: linear-gradient(105deg, rgb(55 213 143 / 90%), rgb(21 177 207 / 90%));
 }
 
 .hero img {
@@ -507,9 +507,17 @@ nav.navigation-principale {
 .contenuA1 article > p:first-of-type del,
 .contenuA2 article > p:first-of-type del {
   margin-left: 4px;
-  color: #aeb6c3;
+  color: #e3e7ed;
   font-size: 10px;
   font-weight: 400;
+}
+
+.contenuA2 article > p:first-of-type del {
+  color: #525d6d;
+}
+
+.contenuA2 {
+  --jaune-etoile: #ffd35a;
 }
 
 .contenuA1 article h3,

@@ -23,6 +23,7 @@ if (menuButton && navigationMenu) {
       isOpen ? "Fermer le menu" : "Ouvrir le menu"
     );
     navigationMenu.classList.toggle("hidden", !isOpen);
+    navigationMenu.classList.toggle("flex", isOpen);
   };
 
   menuButton.addEventListener("click", () => {
